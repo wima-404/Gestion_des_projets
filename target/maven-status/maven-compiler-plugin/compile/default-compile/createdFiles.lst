@@ -1,0 +1,17 @@
+com\constructionxpert\dao\ProjetDAO.class
+com\constructionxpert\dao\RessourceDAO.class
+com\constructionxpert\config\DBConnection.class
+com\constructionxpert\models\Admin.class
+com\constructionxpert\servlets\AuthServlet.class
+com\constructionxpert\servlets\RessourceServlet.class
+com\constructionxpert\dao\AdminDAO.class
+com\constructionxpert\models\TacheRessource.class
+com\constructionxpert\models\Ressource.class
+com\constructionxpert\dao\TacheDAO.class
+com\constructionxpert\servlets\TacheServlet.class
+com\constructionxpert\servlets\DashboardServlet.class
+com\constructionxpert\models\Projet.class
+com\constructionxpert\dao\TacheRessourceDAO.class
+com\constructionxpert\servlets\ProjetServlet.class
+com\constructionxpert\models\Tache.class
+com\constructionxpert\config\AuthFilter.class
